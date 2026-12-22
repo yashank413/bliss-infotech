@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://bliss-infotech.pages.dev/sitemap.xml
